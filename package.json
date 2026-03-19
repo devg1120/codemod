@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@suid/codemod": "^0.12.1"
+  }
+}

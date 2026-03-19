@@ -1,0 +1,80 @@
+
+
+https://github.com/swordev/suid/tree/main/packages/codemod
+
+
+$ npm install @suid/codemod
+$ npx @suid/codemod --help
+
+Usage: @suid/codemod [options] [command]
+
+Options:
+  -V, --version           output the version number
+  -h, --help              display help for command
+
+Commands:
+  react2solid [options]   Transform your MUI React code to SUID SolidJS.
+  mui2suid [options]      Transform a MUI React component into SUID SolidJS component.
+  fix-esm [options]       Fix ESM code (imports).
+  suid-imports [options]  Transforms the SUID imports.
+  help [command]          display help for command
+
+====================================================
+
+test
+└── test.js
+
+------------------------------------------------ react
+import * as React from "react"
+import Button from "@mui/material/Button"
+
+export default function Counter(props: any) {
+  const [value, setValue] = React.useState(0);
+  const { label = 'Increment', ...otherProps } = props;
+  const propsAndValue = { ...props, value };
+  const onClick = () => setValue(value + 1);
+
+  React.useEffect(() => {
+    console.log("Value: " + propsAndValue.value);
+  }, [value]);
+
+  return <div {...otherProps}>
+    Value: {value}
+    <Button onClick={onClick}>{label}</Button>
+  </div>
+}
+------------------------------------------------
+
+
+$ npx @suid/codemod react2solid -i test
+
+test-out
+└── test.js
+
+------------------------------------------------ solid-js
+import Button from "@suid/material/Button";
+import { createSignal, createEffect, on, splitProps, mergeProps } from "solid-js";
+
+export default function Counter(props: any) {
+    const [value, setValue] = createSignal(0);
+    const [, otherProps] = splitProps(props, ["label"]);
+
+    const baseProps = mergeProps({ label: 'Increment' }, props);
+
+    const propsAndValue = mergeProps(props, { get value() { return value() } });
+    const onClick = () => setValue(value() + 1);
+
+    createEffect(on(
+        () => [value()],
+        () => {
+            console.log("Value: " + propsAndValue.value);
+        }
+    ));
+
+    return <div {...otherProps}>
+        Value: {value()}
+        <Button onClick={onClick}>{baseProps.label}</Button>
+    </div>
+}
+
+------------------------------------------------
