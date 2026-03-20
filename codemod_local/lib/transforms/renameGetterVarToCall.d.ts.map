@@ -1,0 +1,1 @@
+{"version":3,"file":"renameGetterVarToCall.d.ts","sourceRoot":"","sources":["../../src/transforms/renameGetterVarToCall.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,UAAU,EAAE,MAAM,UAAU,CAAC;AAEtC,MAAM,CAAC,OAAO,UAAU,qBAAqB,CAC3C,UAAU,EAAE,UAAU,EACtB,WAAW,UAAQ,QAKpB"}

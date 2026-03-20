@@ -1,0 +1,1 @@
+{"version":3,"file":"replaceReactForwardRef.d.ts","sourceRoot":"","sources":["../../src/transforms/replaceReactForwardRef.ts"],"names":[],"mappings":"AAEA,OAAO,EAAE,UAAU,EAAY,MAAM,UAAU,CAAC;AAIhD,MAAM,CAAC,OAAO,UAAU,sBAAsB,CAAC,IAAI,EAAE,UAAU,QAiC9D"}

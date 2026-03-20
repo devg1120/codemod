@@ -1,0 +1,1 @@
+{"version":3,"file":"getReplacePatterns.d.ts","sourceRoot":"","sources":["../../src/utils/getReplacePatterns.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,UAAU,EAAE,MAAM,UAAU,CAAC;AAEtC,MAAM,MAAM,aAAa,GAAG,UAAU,GAAG;IACvC,iBAAiB,CAAC,EAAE,MAAM,CAAC,MAAM,EAAE,MAAM,CAAC,CAAC;CAC5C,CAAC;AAEF,MAAM,CAAC,OAAO,UAAU,kBAAkB,CAAC,MAAM,EAAE,UAAU,sCAG5D"}

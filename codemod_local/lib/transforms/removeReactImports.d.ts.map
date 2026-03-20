@@ -1,0 +1,1 @@
+{"version":3,"file":"removeReactImports.d.ts","sourceRoot":"","sources":["../../src/transforms/removeReactImports.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,UAAU,EAAE,MAAM,UAAU,CAAC;AAEtC,MAAM,CAAC,OAAO,UAAU,kBAAkB,CAAC,MAAM,EAAE,UAAU,QAK5D"}

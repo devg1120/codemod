@@ -1,0 +1,1 @@
+{"version":3,"file":"checkNodeScope.d.ts","sourceRoot":"","sources":["../../src/utils/checkNodeScope.ts"],"names":[],"mappings":"AAEA,OAAO,EAAE,IAAI,EAAE,MAAM,UAAU,CAAC;AAEhC,MAAM,MAAM,SAAS,GAAG,KAAK,GAAG,WAAW,GAAG,qBAAqB,CAAC;AAEpE,MAAM,CAAC,OAAO,UAAU,cAAc,CAAC,IAAI,EAAE,IAAI,EAAE,MAAM,CAAC,EAAE,SAAS,EAAE,WAmBtE"}

@@ -1,0 +1,12 @@
+nvm use 22
+npm install @types/node
+npm run build
+
+cp package.json lib/
+
+node lib/bin.js --help
+
+node lib/bin.js react2solid -i sample
+
+      => sample-out
+

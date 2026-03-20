@@ -1,0 +1,1 @@
+{"version":3,"file":"replaceReactClassNameAttr.d.ts","sourceRoot":"","sources":["../../src/transforms/replaceReactClassNameAttr.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,YAAY,EAAE,MAAM,UAAU,CAAC;AAExC,MAAM,CAAC,OAAO,UAAU,yBAAyB,CAAC,IAAI,EAAE,YAAY,QAEnE"}

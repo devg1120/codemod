@@ -1,0 +1,1 @@
+{"version":3,"file":"replaceReactUseLayoutEffect.d.ts","sourceRoot":"","sources":["../../src/transforms/replaceReactUseLayoutEffect.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,UAAU,EAAE,MAAM,UAAU,CAAC;AAEtC,MAAM,MAAM,kCAAkC,GAAG;IAC/C,kBAAkB,CAAC,EAAE,OAAO,CAAC;CAC9B,CAAC;AAEF,MAAM,CAAC,OAAO,UAAU,2BAA2B,CACjD,IAAI,EAAE,UAAU,EAChB,OAAO,GAAE,kCAAuC,QAMjD"}

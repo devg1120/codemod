@@ -1,0 +1,1 @@
+{"version":3,"file":"replaceReactUseContext.d.ts","sourceRoot":"","sources":["../../src/transforms/replaceReactUseContext.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,UAAU,EAAE,MAAM,UAAU,CAAC;AAEtC,MAAM,CAAC,OAAO,UAAU,sBAAsB,CAAC,IAAI,EAAE,UAAU,QAK9D"}

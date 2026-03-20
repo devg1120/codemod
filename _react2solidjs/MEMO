@@ -1,0 +1,9 @@
+nvm use 20.19
+
+npm install @suid/codemod
+
+npx @suid/codemod react2solid -i src_react
+
+mv src src_org
+cp -r src_react-out src
+
